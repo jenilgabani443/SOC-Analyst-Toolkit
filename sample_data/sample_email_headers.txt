@@ -1,0 +1,15 @@
+Delivered-To: employee@company.com
+Received: from mail-relay-09.suspicious-domain.ru (mail-relay-09.suspicious-domain.ru [45.142.212.60])
+        by mx.company.com with ESMTPS id x9f3
+Received: from [10.0.0.5] by mail-relay-09.suspicious-domain.ru
+From: "IT Support Desk" <it-support@compnay-security.com>
+Reply-To: helpdesk-verify@mail-secure-login.com
+To: employee@company.com
+Subject: URGENT: Your account will be suspended - verify now
+Date: Wed, 14 Jan 2026 03:12:44 +0000
+Authentication-Results: mx.company.com;
+  spf=fail smtp.mailfrom=compnay-security.com;
+  dkim=none;
+  dmarc=fail (p=reject sp=reject dis=none) header.from=compnay-security.com
+Message-ID: <a8f3e9d1-2b4c@mail-secure-login.com>
+X-Mailer: PHPMailer 6.1

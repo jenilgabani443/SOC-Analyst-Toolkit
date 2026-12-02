@@ -1,0 +1,3 @@
+# No external dependencies required — standard library only.
+# Kept here so `pip install -r requirements.txt` works cleanly
+# and so future additions (e.g. requests for live threat intel APIs) have a home.
